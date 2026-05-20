@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kripto Trade Scanner</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="topbar">
+        <div>
+          <p class="eyebrow">Binance USDT Perpetual</p>
+          <h1>Kripto Trade Scanner</h1>
+        </div>
+        <div class="status" id="status">Hazir</div>
+      </section>
+
+      <section class="controls">
+        <label>
+          Top parite
+          <input id="topInput" type="number" min="1" max="200" value="200" />
+        </label>
+        <label>
+          Grup boyutu
+          <input id="batchInput" type="number" min="1" max="25" value="10" />
+        </label>
+        <button id="scanButton" type="button">Taramayi Baslat</button>
+      </section>
+
+      <section class="stats">
+        <article>
+          <span>Taranan</span>
+          <strong id="scannedCount">0</strong>
+        </article>
+        <article>
+          <span>Sinyal</span>
+          <strong id="signalCount">0</strong>
+        </article>
+        <article>
+          <span>En iyi skor</span>
+          <strong id="bestScore">-</strong>
+        </article>
+      </section>
+
+      <section class="panel">
+        <div class="panel-title">
+          <h2>Sinyaller</h2>
+          <span>85 ve uzeri long/short adaylari</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Rank</th>
+                <th>Parite</th>
+                <th>Yon</th>
+                <th>Skor</th>
+                <th>Entry</th>
+                <th>SL</th>
+                <th>TP</th>
+                <th>Sebep</th>
+              </tr>
+            </thead>
+            <tbody id="signalsBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-title">
+          <h2>Watchlist</h2>
+          <span>Skora gore en guclu adaylar</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Rank</th>
+                <th>Parite</th>
+                <th>Yon</th>
+                <th>Skor</th>
+                <th>Trend</th>
+                <th>Structure</th>
+              </tr>
+            </thead>
+            <tbody id="watchlistBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
+
